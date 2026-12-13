@@ -1,7 +1,7 @@
 ---
 services:
   hana:
-    image: saplabs/hanaexpress:2.00.088.00.20251110.1@sha256:432be2785506e97cefc413f495393fc22fcdda034c2c80db2f0f88efeb16dfaf
+    image: saplabs/hanaexpress:2.00.089.06.20261109.1@sha256:fbecc062e878f31f56804c73c7d6ecee139330df0e41c7762d058c58c89fbd24
     command: --agree-to-sap-license --dont-check-system --dont-check-mount-points --master-password HXEHana1
     ports:
       - 39013:39013
